@@ -1,0 +1,9 @@
+Patient: Smith
+Total Bill: $475.00
+
+Patient: Johnson
+Total Bill: $600.00
+
+Patient: Williams
+Total Bill: $2500.00
+

@@ -1,0 +1,3 @@
+Smith,consultation,150,medication,75,xray,250
+Johnson,emergency,500,medication,100
+Williams,surgery,2000,medication,200,recovery,300
